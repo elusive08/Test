@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Favourite Quotes</title>
+</head>
+<body>
+
+  <h1>All Favourite Quotes</h1>
+
+  <a href="/add">Add New Quote</a>
+  <br><br>
+
+  <% if (quotes.length === 0) { %>
+    <p>No quotes yet. Add one!</p>
+  <% } %>
+
+  <% quotes.forEach(q => { %>
+    <div style="margin-bottom: 20px;">
+      <p><strong>"<%= q.text %>"</strong></p>
+      <p>- <%= q.author %></p>
+      <small>Added on: <%= q.createdAt.toDateString() %></small>
+      <hr>
+    </div>
+  <% }) %>
+
+
+  <a href="/clear">Clear All Quotes</a>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Quote</title>
+</head>
+<body>
+
+  <h1>Add a New Quote</h1>
+
+  <form action="/add" method="POST">
+    <label>Quote:</label><br>
+    <textarea name="text" rows="4" cols="40" maxlength="150" required></textarea>
+    <br><br>
+
+    <label>Author:</label><br>
+    <input type="text" name="author" required>
+    <br><br>
+
+    <button type="submit">Save Quote</button>
+  </form>
+
+  <br>
+  <a href="/">Back to Home</a>
+
+</body>
+</html>
