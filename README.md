@@ -1,5 +1,5 @@
 ```markdown
-# Test — Friendly Guide for Humans 👋
+# Test — Friendly Guide 
 
 Welcome! This repository ("Test") contains a JavaScript project that uses EJS templates. This README is written to be friendly and approachable — especially if you're new to web development. I'll explain what the repo likely contains, how to get it running, and step-by-step guidance for common beginner tasks.
 
